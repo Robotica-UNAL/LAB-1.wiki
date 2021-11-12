@@ -1,0 +1,1 @@
+Información bibliografica necesaria para el  desarrollo del proyecto 
